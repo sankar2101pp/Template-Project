@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Bootstrap</title>
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+	<style>
+		@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Momo+Signature&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TASA+Orbiter:wght@400..800&display=swap');
+		
+		.carousel-inner
+		{
+			height: 560px;
+			padding: 0px 500px;
+			display: flex;
+			align-items: center;
+		}
+		.para
+		{
+			height: 100vh;
+			width: 100%;
+			padding: 50px 40px;
+			background-image: url("image-bg.jpg");
+			background-size: cover;
+			background-attachment: scroll;
+
+		}
+		.para .para1
+		{
+
+			width: 95vw;
+			color: white;
+			display: flex;
+			align-items: center;
+			
+		}
+		.logo 
+		{
+			font-family: "Fjalla One",sans-serif;
+		}
+		.logo1
+		{ 
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+		.logo2
+		{
+
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+		.container
+		{
+			display: flex;
+			flex-direction: column;
+			align-items: right;
+		}
+		.card
+		{
+			
+  			border-radius: 20px;
+  			overflow: hidden;
+  			transition: transform 0.9s;
+		}
+
+		.card:hover
+		{
+    		transform: scale(1.05);
+		}
+  		
+		.card-top 
+		{
+  			background: #f0f0f0;       
+ 			padding: 40px 0;
+  			text-align: center;
+		}
+		.card-body
+		{
+  			background: #111a28;         
+  			border-radius: 0 0 20px 20px;
+  			color: white;
+		}
+
+		/*@media(max-width: 787px)
+		.nav-tabs
+		{
+			width: 100%;
+			display: flex;
+			justify-content: space-between;
+
+		}*/
+		
+	
+
+	</style>
+	
+</head>
+<body>
+	<div class="first-page"  style="background-color: gray;">
+		<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top" >
+		  <div class="container">
+
+		    <a class="navbar-brand fw-bold fs-3" href="#">Feane<span class="text-danger"></span></a>
+
+		    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>
+
+		    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+		      <ul class="navbar-nav align-items-lg-center">
+
+		        <li class="nav-item"><a class="nav-link active mx-2" href="#">Home</a></li>
+		        <li class="nav-item"><a class="nav-link mx-2" href="#">Menu</a></li>
+		        <li class="nav-item"><a class="nav-link mx-2" href="#">About</a></li>
+		        <li class="nav-item"><a class="nav-link mx-2" href="#">Book Table</a></li>
+		        
+		        <li class="nav-item dropdown mx-2">
+		          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Food Collection</a>
+		          <ul class="dropdown-menu">
+		            <li><a class="dropdown-item" href="#">burger</a></li>
+		            <li><a class="dropdown-item" href="#">pizza</a></li>
+		            <li><a class="dropdown-item" href="#">spring roll</a></li>
+		          </ul>
+		        </li>
+
+		        <li class="nav-item"><a class="nav-link mx-2" href="#">Contact</a></li>
+
+		        <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+		          <a class="btn btn-danger rounded-pill px-4 fw-semibold" href="#">Book a Table</a>
+		        </li>
+
+		      </ul>
+		    </div>
+		  </div>
+		</nav>
+	</div>
+	<div class="para"></div>
+		<!-- <div id="container" class="carousel slide" id="slide1">
+			<div class="carousel-inner">
+				<div class="carousel-indicators">
+				    <button type="button"  data-bs-slide-to="0" class="active" aria-current="true" data-bs-target="slide1"></button>
+				    <button type="button"  data-bs-slide-to="1" data-bs-target="slide1"></button>
+				    <button type="button"  data-bs-slide-to="2" data-bs-target="slide1"></button>
+	  			</div>
+					<div class="carousel-item active" data-bs-interval="1000">
+					    <div class="d-flex justify-content-center py-1" class="d-block">
+							    <p class="para1">Fast Food Restaurant<br>
+										Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat dolore, iste magni quos nihil ducimus libero ipsam.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div> -->
+
+
+		<div class="logo1 ">
+			<button type="button" style="font-size: 2em;" class="btn">Our Menu</button>
+		</div>
+		<div class="logo2"><br>
+			<ul class="nav nav-tabs" style="font-size: 1.5em;">
+			<li class="nav-item" >
+				<a class="nav-link" style="color:black;" href="#">All</a>
+			</li>
+			<li class="nav-item" id="demo">
+				<a class="nav-link" style="color: black;" href="#demo">Burger</a>
+			</li>
+			<li class="nav-item" id="pizza-card">
+				<a class="nav-link" style="color: black;" href="#pizza-card">Pizza</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" style="color: black;" href="#">Pasta</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" style="color: black;" href="#">Fries</a>
+			</li>
+		</div>
+
+		<div class="container ">
+			<div class="row" id="demo">
+				<div class="col-4 p-2 m-3 col-md-3 col-lg-3 mb-4 ">
+					<div class="card" >
+						<div class="card-top">
+							<img class="card-img" src="f1.png" alt="....">
+							<div class="card-body">
+								<h3 class="card-title">Delicious Pizza</h3>
+								<p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+								<div class="d-flex justify-content-between align-items-center mt-2">
+									<h2 class="card-title ">$50</h2>
+									<button class="btn btn-warning rounded-circle">
+		              		🛒
+		            	</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-4 p-2 m-3 col-md-3 col-lg-3 mb-4 ">
+					<div class="card" >
+						<div class="card-top">
+							<img class="card-img" src="f1.png" alt="....">
+							<div class="card-body">
+								<h3 class="card-title">Delicious Pizza</h3>
+								<p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+								<div class="d-flex justify-content-between align-items-center mt-2">
+									<h2 class="card-title ">$50</h2>
+									<button class="btn btn-warning rounded-circle">
+		             		🛒
+		            	</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-4 p-2 m-3 col-md-3 col-lg-3 mb-4 ">
+					<div class="card" >
+						<div class="card-top">
+							<img class="card-img" src="f3.png" alt="....">
+							<div class="card-body">
+								<h3 class="card-title">Delicious Pizza</h3>
+								<p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+								<div class="d-flex justify-content-between align-items-center mt-2">
+									<h2 class="card-title ">$50</h2>
+									<button class="btn btn-warning rounded-circle">
+		              					🛒
+		            				</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-4 p-2 m-3 col-md-3 col-lg-3 mb-4" id="pizza-card">
+					<div class="card" >
+						<div class="card-top">
+							<img class="card-img" src="f4.png" alt="....">
+							<div class="card-body">
+								<h3 class="card-title">Delicious Pizza</h3>
+								<p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+								<div class="d-flex justify-content-between align-items-center mt-2">
+									<h2 class="card-title ">$50</h2>
+									<button class="btn btn-warning rounded-circle">
+		              					🛒
+		            				</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-4 p-2 m-3 col-md-3 col-lg-3 mb-4 ">
+					<div class="card" >
+						<div class="card-top">
+							<img class="card-img" src="f5.png" alt="....">
+							<div class="card-body">
+								<h3 class="card-title">Delicious Pizza</h3>
+								<p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+								<div class="d-flex justify-content-between align-items-center mt-2">
+									<h2 class="card-title ">$50</h2>
+									<button class="btn btn-warning rounded-circle">
+		              					🛒
+		            				</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-4 p-2 m-3 col-md-3 col-lg-3 mb-4 ">
+					<div class="card" >
+						<div class="card-top">
+							<img class="card-img" src="f6.png" alt="....">
+							<div class="card-body">
+								<h3 class="card-title">Delicious Pizza</h3>
+								<p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+								<div class="d-flex justify-content-between align-items-center mt-2">
+									<h2 class="card-title ">$50</h2>
+									<button class="btn btn-warning rounded-circle">
+		              					🛒
+		            				</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-4 p-2 m-3 col-md-3 col-lg-3 mb-4 ">
+					<div class="card" >
+						<div class="card-top">
+							<img class="card-img" src="f7.png" alt="....">
+							<div class="card-body">
+								<h3 class="card-title">Delicious Pizza</h3>
+								<p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+								<div class="d-flex justify-content-between align-items-center mt-2">
+									<h2 class="card-title ">$50</h2>
+									<button class="btn btn-warning rounded-circle">
+		              					🛒
+		            				</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-4 p-2 m-3 col-md-3 col-lg-3 mb-4 ">
+					<div class="card" >
+						<div class="card-top">
+							<img class="card-img" src="f8.png" alt="....">
+							<div class="card-body">
+								<h3 class="card-title">Delicious Pizza</h3>
+								<p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+								<div class="d-flex justify-content-between align-items-center mt-2">
+									<h2 class="card-title ">$50</h2>
+									<button class="btn btn-warning rounded-circle">
+		              					🛒
+		            				</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-4 p-2 m-3 col-md-3 col-lg-3 mb-4 ">
+					<div class="card" >
+						<div class="card-top">
+							<img class="card-img" src="f9.png" alt="....">
+							<div class="card-body">
+								<h3 class="card-title">Delicious Pizza</h3>
+								<p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+								<div class="d-flex justify-content-between align-items-center mt-2">
+									<h2 class="card-title ">$50</h2>
+									<button class="btn btn-warning rounded-circle">
+		              					🛒
+		            				</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+					
+
+
+	
+	
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

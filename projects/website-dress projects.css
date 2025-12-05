@@ -1,0 +1,240 @@
+:root {
+    --primary-dark: #222;
+    --secondary-gray: #777;
+    --light-bg: #f8f8f8;
+    --accent-color: #b8860b; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--primary-dark);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-dark);
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: gray;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;
+    font-size: 1.2em; /* Added font size for logo */
+}
+
+.main-nav a {
+    margin: 0 15px;
+    font-size: 1em;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--primary-dark);
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: lightblue;
+}
+
+
+.utility-icons a {
+    margin-left: 20px;
+    font-size: 1.2em;
+    color: var(--primary-dark);
+    transition: color 0.3s;
+}
+
+.utility-icons a:hover {
+    color: var(--accent-color);
+}
+ 
+.main-container {
+    max-width: 1350px;
+    padding: 0 10px;
+    display: grid;
+    grid-template-columns: 1fr 2fr; 
+    grid-gap: 10px;
+    background-color: darkkhaki;
+}
+
+.sidebar {
+    padding: 30px 30px;
+}
+
+.sidebar h3 {
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group h4 {
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--primary-dark);
+}
+
+.filter-group ul {
+    list-style: none;
+}
+
+.filter-group ul li a {
+    color: var(--secondary-gray);
+    font-size: 16px;
+    display: block;
+    padding: 5px 0;
+}
+
+.product-grid-area h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    grid-gap: 20px;
+}
+
+.product-card {
+    background-color: #fff;
+    border: 1px solid #eee;
+    text-align: center;
+    transition: box-shadow 0.3s;
+    overflow: hidden;
+
+}
+
+.product-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.product-image {
+    width: 100%;
+    height: 400px; 
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.9s;
+
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.06);
+}
+
+#img-Mens-fancy-dhoti-kurta {
+    background-image: url("Men's fancy dhoti kurta.jpeg");
+}
+#img-Mens-solid-formal-shirt {
+    background-image: url("Men's solid formal shirt.jpeg");
+}
+#img-Pattu-veshti-and-shirts {
+    background-image: url("Pattu veshti and shirts.jpeg");
+}
+#img-Sleeve-casual-short-kurta {
+    background-image: url("Sleeve casual short kurta.jpeg");
+}
+#img-Western-sherwani-groom {
+    background-image: url("Western sherwani groom.jpeg");
+}
+#img-T-shirts {
+    background-image: url("T-shirts.jpeg");
+}
+
+
+.product-info {
+    padding: 15px 10px;
+}
+
+.product-info h4 {
+    margin-bottom: 5px;
+    color: var(--primary-dark);
+}
+
+.price {
+    color: var(--secondary-gray);
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.btn-add {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: var(--primary-dark);
+    color: #fff;
+    letter-spacing: 1px;
+    border: 1px solid var(--primary-dark);
+    transition: background-color 0.3s;
+}
+
+.btn-add:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+@media (max-width: 992px) {
+    .main-header { 
+        padding: 10px 20px;
+    }
+    
+    .main-nav {
+        flex-basis: 50%;
+        margin-top: 10px;
+        text-align: center;
+        padding-top: 10px;
+        border-top: 1px solid #eee;
+    }
+
+    .main-nav a {
+        margin: 5px 10px; 
+        display: inline-block; 
+
+    .utility-icons {
+        margin-left: auto; 
+    }
+
+}
+
+@media (max-width: 787px) {
+
+    .main-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .sidebar {
+        padding: 0 20px;
+    }
+
+    .main-header {
+        justify-content: space-between;
+        padding: 15px 20px;
+    }
+    
+    .main-nav {
+        display: none;
+    }
+    
+
+}
